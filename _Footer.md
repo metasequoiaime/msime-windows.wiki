@@ -1,0 +1,1 @@
+水杉输入法 · [官网](https://msime.app) · [用户文档](https://msime.app/docs/) · GPL-3.0 · 内测中，功能与稳定性可能变动，以 [Releases](https://github.com/metasequoiaime/MSIME-Windows/releases) 与 [官网文档](https://msime.app/docs/) 为准
