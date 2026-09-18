@@ -10,6 +10,24 @@ TSF DLL 采用静态 CRT 构建，被加载进宿主进程时不依赖运行库�
 
 > **x86 与 x64 是两套独立的运行库。** 即使已装较新的 x86 版本，也不能替代这里需要的 x64 版本。若 Windows 事件查看器记录了 `MetasequoiaImeServer.exe` 或 `MetasequoiaImeSettings.exe` 因 `MSVCP140.dll` 或 `VCRUNTIME140.dll` 无法启动，就是这个原因。
 
+## 候选项翻译功能只有部分候选项有翻译展示，短语没有翻译
+
+这个功能需要自己配置 api key。这里建议优先使用小牛翻译。小牛翻译有持续的免费的额度赠送，足够在日常打字过程中使用。
+
+首先，登录小牛翻译的网站，然后进入控制台，
+
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/2f540577-29af-43c8-82db-c37c253c2607" />
+
+接下来，把这里的 API-KEY 和 APIID 填写到设置中，即可生效。
+
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/e6e4fbae-10ad-4937-8bc1-a881b2ef6af2" />
+
+<img width="1328" height="1054" alt="image" src="https://github.com/user-attachments/assets/64db6109-0a07-486f-860b-d7dad5c6b4f3" />
+
+如果不确定填写的配置是否生效，可以点击下面的测试配置的按钮进行测试。
+
+<img width="1328" height="1054" alt="image" src="https://github.com/user-attachments/assets/9b707358-8f55-41e0-a3e9-0aabf431e527" />
+
 ## 候选窗始终不出现
 
 先确认已安装 **Microsoft Edge WebView2 Runtime**（在「设置 → 应用 → 已安装的应用」里搜索 WebView2）。当前版本的候选窗由 WebView2 渲染，运行时缺失会导致窗口无法显示。
