@@ -16,17 +16,17 @@ TSF DLL 采用静态 CRT 构建，被加载进宿主进程时不依赖运行库�
 
 首先，登录小牛翻译的网站，然后进入控制台，
 
-<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/2f540577-29af-43c8-82db-c37c253c2607" />
+![](https://github.com/user-attachments/assets/2f540577-29af-43c8-82db-c37c253c2607)
 
 接下来，把这里的 API-KEY 和 APIID 填写到设置中，即可生效。
 
-<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/e6e4fbae-10ad-4937-8bc1-a881b2ef6af2" />
+![](https://github.com/user-attachments/assets/e6e4fbae-10ad-4937-8bc1-a881b2ef6af2)
 
-<img width="1328" height="1054" alt="image" src="https://github.com/user-attachments/assets/64db6109-0a07-486f-860b-d7dad5c6b4f3" />
+![](https://github.com/user-attachments/assets/64db6109-0a07-486f-860b-d7dad5c6b4f3)
 
 如果不确定填写的配置是否生效，可以点击下面的测试配置的按钮进行测试。
 
-<img width="1328" height="1054" alt="image" src="https://github.com/user-attachments/assets/9b707358-8f55-41e0-a3e9-0aabf431e527" />
+![](https://github.com/user-attachments/assets/9b707358-8f55-41e0-a3e9-0aabf431e527)
 
 ## 候选窗始终不出现
 
