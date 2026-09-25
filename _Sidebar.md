@@ -7,6 +7,7 @@
 - [[常见问题|FAQ]]
 - [[更新日志|Changelog]]
 - [[参与贡献|Contributing]]
+- [[Windows输入法开发知识共享|Windows IME Dev Related]]
 
 ---
 
