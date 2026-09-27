@@ -137,6 +137,15 @@
 
 上屏方式可选 TSF、SendInput 或 `Ctrl + V`。豆包流式识别可开启 inline 预编辑（仅 TSF 上屏时生效）。
 
+### 豆包流式语音识别2.0接入
+
+访问豆包的[控制台](https://console.volcengine.com/speech/new/setting/apikeys?projectName=default&_vtm_=a106466.b106468.0_0.0_0.0.1_11_000J4NCWL5xPtPrMwlQ3ilQxfn2UtC)，每个新用户都有 20 小时的免费额度，填入这个 API Key 即可使用语音输入。
+
+![](https://github.com/user-attachments/assets/8465868d-618a-43d5-8a3f-e378a1ce97a7)
+
+![](https://github.com/user-attachments/assets/77022538-ada9-46e4-99c6-55513036f54b)
+
+
 ## 手写 / 屏幕键盘 / 工具栏 / 皮肤
 
 - **手写识别板**：鼠标或触控书写。若没有结果，确认 Windows 已安装中文手写包。
