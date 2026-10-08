@@ -10,6 +10,8 @@ TSF DLL 采用静态 CRT 构建，被加载进宿主进程时不依赖运行库�
 
 > **x86 与 x64 是两套独立的运行库。** 即使已装较新的 x86 版本，也不能替代这里需要的 x64 版本。若 Windows 事件查看器记录了 `MetasequoiaImeServer.exe` 或 `MetasequoiaImeSettings.exe` 因 `MSVCP140.dll` 或 `VCRUNTIME140.dll` 无法启动，就是这个原因。
 
+此外，如果设置界面无法打开，请确认系统是否缺少 webview2 运行环境，或者确认是否有安装 Edge 浏览器。关于 webview2 运行时环境，可以到[这里](https://developer.microsoft.com/en-us/microsoft-edge/webview2?form=MA13LH&cs=2775290602#download)下载。
+
 ## 候选项翻译功能只有部分候选项有翻译展示，短语没有翻译
 
 这个功能需要自己配置 api key。这里建议优先使用小牛翻译。小牛翻译有持续的免费的额度赠送，足够在日常打字过程中使用。
@@ -27,6 +29,17 @@ TSF DLL 采用静态 CRT 构建，被加载进宿主进程时不依赖运行库�
 如果不确定填写的配置是否生效，可以点击下面的测试配置的按钮进行测试。
 
 ![](https://github.com/user-attachments/assets/9b707358-8f55-41e0-a3e9-0aabf431e527)
+
+## 为什么我按斜杠打不出中文的顿号
+
+当前版本的水杉的中文顿号是通过反斜杠(\)来打出。后续版本可能会支持自定义正斜杠也可以打出中文顿号。
+
+## 为什么我的输入法切换过来默认总是英文的
+
+这个可以在设置->输入->默认中英文以及中英文状态那里进行设置。
+
+![](https://github.com/user-attachments/assets/699add6e-bc9e-4296-98fa-57963ebcbad1)
+
 
 ## 候选窗始终不出现
 
