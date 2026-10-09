@@ -30,6 +30,23 @@ TSF DLL 采用静态 CRT 构建，被加载进宿主进程时不依赖运行库�
 
 ![](https://github.com/user-attachments/assets/9b707358-8f55-41e0-a3e9-0aabf431e527)
 
+## 隐藏工具栏之后，该怎么重新打开设置界面？
+
+可以右键语言栏的中英图标。也可以直接点击应用的图标。
+
+![](https://github.com/user-attachments/assets/e3b1f750-9265-487e-ab2a-198f2c9219a8)
+
+## 为什么我无论如何也找不到调整候选项数量的设置？
+
+请看下面的截图。
+
+![](https://github.com/user-attachments/assets/485ce25c-8914-48b6-aa52-48a10abf775a)
+
+
+## 如何将翻译出来的英文直接上屏
+
+使用 Ctrl + Enter 快捷键。
+
 ## 为什么我按斜杠打不出中文的顿号
 
 当前版本的水杉的中文顿号是通过反斜杠(\)来打出。后续版本可能会支持自定义正斜杠也可以打出中文顿号。
