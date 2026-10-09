@@ -40,7 +40,6 @@ TSF DLL 采用静态 CRT 构建，被加载进宿主进程时不依赖运行库�
 
 ![](https://github.com/user-attachments/assets/f4aae8fa-d73b-404e-a66e-d7edc0c0ac0d)
 
-
 ## 为什么我的输入法切换过来默认总是英文的
 
 这个可以在设置->输入->默认中英文以及中英文状态那里进行设置。
@@ -52,6 +51,22 @@ TSF DLL 采用静态 CRT 构建，被加载进宿主进程时不依赖运行库�
 可以在，在实用功能中可以进行关闭，如下图所示。
 
 ![](https://github.com/user-attachments/assets/cf3ea71e-9167-457c-9176-88dae4954aad)
+
+## 如何配置AI辅助的 api？
+
+如果愿意花钱，可以使用 deepseek 的 api。如果想试一下免费模型，可以去[硅基流动](https://cloud.siliconflow.cn/me/models)试用一下他们的免费模型。
+
+这里以 XingChenAGI/Xing4.0-29B 模型为例：
+
+![](https://github.com/user-attachments/assets/192944d8-bc1c-4a25-bcb9-0a643f0a4e96)
+
+![](https://github.com/user-attachments/assets/a93ea171-d7b3-468b-947b-b81fac456d33)
+
+![](https://github.com/user-attachments/assets/dc82204e-ebbf-48f8-9501-619e2ebdcddb)
+
+这里选择 siliconflow 供应商，然后，把模型名称和密钥分别填入，点击测试按钮，测试成功，接下来就可以使用了。
+
+![](https://github.com/user-attachments/assets/f9407f13-2de3-4428-adc6-75ce75f1128a)
 
 ## 候选窗始终不出现
 
