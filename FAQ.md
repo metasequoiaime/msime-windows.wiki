@@ -68,6 +68,13 @@ TSF DLL 采用静态 CRT 构建，被加载进宿主进程时不依赖运行库�
 
 ![](https://github.com/user-attachments/assets/f9407f13-2de3-4428-adc6-75ce75f1128a)
 
+## 如何将水杉设置为默认的输入法
+
+
+https://github.com/user-attachments/assets/3eb4624a-d4fe-4821-8e91-e95a9bf361eb
+
+
+
 ## 候选窗始终不出现
 
 先确认已安装 **Microsoft Edge WebView2 Runtime**（在「设置 → 应用 → 已安装的应用」里搜索 WebView2）。当前版本的候选窗由 WebView2 渲染，运行时缺失会导致窗口无法显示。
