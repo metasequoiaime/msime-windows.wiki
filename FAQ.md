@@ -80,6 +80,12 @@ https://github.com/user-attachments/assets/3eb4624a-d4fe-4821-8e91-e95a9bf361eb
 
 ![](https://github.com/user-attachments/assets/a6706d70-5467-44d5-a878-2410e271c92f)
 
+## 如何导入词汇包？
+
+可将自己的词库包的格式整理成水杉支持的格式：
+
+![](https://github.com/user-attachments/assets/af719458-b3c7-4342-8f60-bc4ebee6db33)
+
 ## 候选窗始终不出现
 
 先确认已安装 **Microsoft Edge WebView2 Runtime**（在「设置 → 应用 → 已安装的应用」里搜索 WebView2）。当前版本的候选窗由 WebView2 渲染，运行时缺失会导致窗口无法显示。
