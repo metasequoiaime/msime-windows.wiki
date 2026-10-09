@@ -70,10 +70,15 @@ TSF DLL 采用静态 CRT 构建，被加载进宿主进程时不依赖运行库�
 
 ## 如何将水杉设置为默认的输入法
 
-
 https://github.com/user-attachments/assets/3eb4624a-d4fe-4821-8e91-e95a9bf361eb
 
+### 如何把英文键盘也删掉呢
 
+这个时候需要删掉英文语言包，可视个人需要来定。
+
+![](https://github.com/user-attachments/assets/24b895eb-6fbf-4a5a-914e-0348a0fb21ac)
+
+![](https://github.com/user-attachments/assets/a6706d70-5467-44d5-a878-2410e271c92f)
 
 ## 候选窗始终不出现
 
