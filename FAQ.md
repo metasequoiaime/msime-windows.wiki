@@ -40,6 +40,11 @@ TSF DLL 采用静态 CRT 构建，被加载进宿主进程时不依赖运行库�
 
 ![](https://github.com/user-attachments/assets/699add6e-bc9e-4296-98fa-57963ebcbad1)
 
+## 候选窗的 emoji 可以关闭吗
+
+可以在，在实用功能中可以进行关闭，如下图所示。
+
+![](https://github.com/user-attachments/assets/cf3ea71e-9167-457c-9176-88dae4954aad)
 
 ## 候选窗始终不出现
 
